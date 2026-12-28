@@ -190,7 +190,7 @@ a {
 .brand-logo {
   height: 46px;
   width: auto;
-  max-width: 130px;
+  max-width: 150px;
   object-fit: contain;
   flex-shrink: 0;
 }
